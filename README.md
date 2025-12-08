@@ -24,7 +24,17 @@ CurrencyConverterWeb/<br>
 ├── app.js       # Fetch rates, handle inputs, perform conversions<br>
 └── .vscode/     # Optional VS Code workspace settings<br>
 
+---
+## 🖼️ Website ScreenShots
 
+- Initial View
+![Initial View](https://github.com/AkashWarkhad/CurrencyConverterWeb/blob/main/Images/Initial_View.png)
+
+- Options View
+![Options View](https://github.com/AkashWarkhad/CurrencyConverterWeb/blob/main/Images/dropDown.png)
+
+- Final View
+![Final View](https://github.com/AkashWarkhad/CurrencyConverterWeb/blob/main/Images/Final_Response.png)
 ---
 
 ## 🚀 How to Use Locally
